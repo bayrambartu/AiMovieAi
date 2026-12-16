@@ -4,6 +4,8 @@
 
 A Turkish-first movie discovery app with natural-language recommendations, a live TMDB catalog, and personal film collections. Built with **Go, React, PostgreSQL, and a local Ollama model**.
 
+![aimovieai home page: "Bu akşam, başka bir dünyaya." hero with a "Bana bir film bul" call to action](docs/screenshots/discover.png)
+
 ## What you can do
 
 - **Discover films:** search by title, browse genres, sort, paginate, and open detailed film cards.
@@ -11,6 +13,28 @@ A Turkish-first movie discovery app with natural-language recommendations, a liv
 - **See grounded recommendations:** suggested films are resolved through TMDB; explanations use actual movie metadata.
 - **Keep your collection:** register, sign in, save films, mark them watched, like them, and rate them.
 - **Browse as a guest:** new accounts start with an empty collection; guest films are not automatically imported.
+
+## Screenshots
+
+The interface is in Turkish. Film metadata and artwork come from TMDB.
+
+### Describe a story — *Senin için*
+
+Write a mood, a film you love, or a genre in your own words. Quick prompts, a minimum rating, a genre filter, and an option to skip watched films narrow the request.
+
+![Senin için page: free-form request box with quick prompts and rating, genre and watched filters](docs/screenshots/for-you.png)
+
+### Browse the catalog — *Keşfet*
+
+Filter the TMDB catalog by genre and sort it. Save a film from its poster, see which ones you have watched, and open a poster to like, rate or find similar films.
+
+![Keşfet catalog: genre filters, sort menu and a poster grid with ratings, bookmarks and a watched badge](docs/screenshots/catalog.png)
+
+### Keep your collection — *Listem*
+
+Saved, watched, liked and rated films stay in your account.
+
+![Listem page: personal collection with four saved films](docs/screenshots/my-list.png)
 
 ## How it works
 
